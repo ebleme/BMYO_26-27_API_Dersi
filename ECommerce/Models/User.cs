@@ -14,6 +14,6 @@ namespace ECommerce.Models
 
         public string Hash { get; set; }
         public string Salt { get; set; }
-        public bool IsActive { get; set; }
+        public bool IsActive { get; set; } = true;
     }
 }

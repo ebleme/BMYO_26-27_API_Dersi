@@ -4,7 +4,8 @@ using System.Collections.Generic;
 
 namespace ECommerce.Data
 {
-    // Mock Database
+    // Veri tabanını, tabloları, tablolar arasındaki ilişkileri
+    // Eklediğimiz, yönettiğimiz çok önemli bir class
     public class AppDataContext: DbContext
     {
         public AppDataContext(
@@ -14,6 +15,8 @@ namespace ECommerce.Data
         {
         }
 
+        // DB set ile yazdığımız her şey bir tablodur.
         public DbSet<Product> Products { get; set; }
+        public DbSet<User> Users { get; set; }
     }
 }
