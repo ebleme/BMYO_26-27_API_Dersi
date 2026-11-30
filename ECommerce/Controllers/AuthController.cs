@@ -2,6 +2,7 @@
 using ECommerce.DTOs;
 using ECommerce.Helpers;
 using ECommerce.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ECommerce.Controllers
@@ -14,11 +15,14 @@ namespace ECommerce.Controllers
         // Dependency Injection
         private readonly AppDataContext db;
         private readonly IPasswordHasher ph;
+        private readonly JwtTokenHelper jwtHelper;
         public AuthController(AppDataContext _db, 
-            IPasswordHasher _ph    )
+            IPasswordHasher _ph ,
+            JwtTokenHelper _jwtTokenHelper)
         {
             db = _db;
             ph = _ph;
+            jwtHelper = _jwtTokenHelper;
         }
 
         [HttpPost("Register")]
@@ -40,7 +44,6 @@ namespace ECommerce.Controllers
             return Ok();
         }
 
-
         [HttpPost("Login")]
         public async Task<IActionResult> Login(LoginDTO dto)
         {
@@ -59,7 +62,12 @@ namespace ECommerce.Controllers
             if (!isSuccess) 
                 return BadRequest("Kullanıcı bilgielri hatalı");
             else
-                return Ok("Başarılı");
+            {
+                // Tokrn üret ve döndür
+              string jwtToken =  jwtHelper.GenerateToken(user.Id, user.Email);
+                return Ok(jwtToken);
+            
+            }
 
         }
 

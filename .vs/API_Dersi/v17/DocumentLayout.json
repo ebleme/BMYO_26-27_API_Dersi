@@ -3,36 +3,32 @@
   "WorkspaceRootPath": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\helpers\\jwttokenhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\helpers\\jwttokenhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\data\\appdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\data\\appdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|c:\\depo\\projeler\\kbu myo\\bmyo_26-27_api_dersi\\ecommerce\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D709E831-7FC4-424D-992A-5AC7F10AB331}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,37 +38,76 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Helpers\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Helpers\\PasswordHasher.cs",
+              "ToolTip": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Helpers\\PasswordHasher.cs",
+              "RelativeToolTip": "ECommerce\\Helpers\\PasswordHasher.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T12:43:18.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T12:39:08.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JwtTokenHelper.cs",
+              "DocumentMoniker": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Helpers\\JwtTokenHelper.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Helpers\\JwtTokenHelper.cs",
+              "ToolTip": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Helpers\\JwtTokenHelper.cs",
+              "RelativeToolTip": "ECommerce\\Helpers\\JwtTokenHelper.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T12:13:16.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "ECommerce\\Controllers\\AuthController.cs",
               "ToolTip": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Controllers\\AuthController.cs",
               "RelativeToolTip": "ECommerce\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAkwDgAAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAAAgwDoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T11:36:03.891Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Program.cs",
               "RelativeDocumentMoniker": "ECommerce\\Program.cs",
               "ToolTip": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Program.cs",
               "RelativeToolTip": "ECommerce\\Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T11:03:57.591Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "LoginDTO.cs",
               "DocumentMoniker": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\DTOs\\LoginDTO.cs",
               "RelativeDocumentMoniker": "ECommerce\\DTOs\\LoginDTO.cs",
@@ -85,65 +120,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PasswordHasher.cs",
-              "DocumentMoniker": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Helpers\\PasswordHasher.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Helpers\\PasswordHasher.cs",
-              "ToolTip": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Helpers\\PasswordHasher.cs",
-              "RelativeToolTip": "ECommerce\\Helpers\\PasswordHasher.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T11:56:18.213Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AppDataContext.cs",
-              "DocumentMoniker": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Data\\AppDataContext.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Data\\AppDataContext.cs",
-              "ToolTip": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Data\\AppDataContext.cs",
-              "RelativeToolTip": "ECommerce\\Data\\AppDataContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T11:43:29.375Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "RegisterDTO.cs",
-              "DocumentMoniker": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\DTOs\\RegisterDTO.cs",
-              "RelativeDocumentMoniker": "ECommerce\\DTOs\\RegisterDTO.cs",
-              "ToolTip": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\DTOs\\RegisterDTO.cs",
-              "RelativeToolTip": "ECommerce\\DTOs\\RegisterDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T11:40:34.795Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\appsettings.json",
               "RelativeDocumentMoniker": "ECommerce\\appsettings.json",
               "ToolTip": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\appsettings.json",
               "RelativeToolTip": "ECommerce\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-11-23T11:35:25.64Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Models\\User.cs",
-              "RelativeDocumentMoniker": "ECommerce\\Models\\User.cs",
-              "ToolTip": "C:\\Depo\\Projeler\\KBU MYO\\BMYO_26-27_API_Dersi\\ECommerce\\Models\\User.cs",
-              "RelativeToolTip": "ECommerce\\Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T13:06:48.382Z"
             }
           ]
         }
