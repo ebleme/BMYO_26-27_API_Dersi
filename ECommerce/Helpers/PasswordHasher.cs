@@ -2,12 +2,19 @@
 
 namespace ECommerce.Helpers
 {
-    public class PasswordHasher
+    public interface IPasswordHasher
+    {
+        byte[] GenerateSalt();
+        string Hash(string password, byte[] salt);
+        bool Verify(string password, string storedPassword, string salt);
+    }
+
+    public class PasswordHasher : IPasswordHasher
     {
         private const int SaltSize = 16; // 128 bit
         private const int HashSize = 32; // 256 bit
         private const int Iterations = 100_000;
-        private static readonly HashAlgorithmName 
+        private static readonly HashAlgorithmName
             hashAlgorithm = HashAlgorithmName.SHA256;
 
         public byte[] GenerateSalt()
@@ -18,10 +25,10 @@ namespace ECommerce.Helpers
 
         public string Hash(string password, byte[] salt)
         {
-            byte[] hash = 
-                Rfc2898DeriveBytes.Pbkdf2(password, 
-                salt, 
-                Iterations, 
+            byte[] hash =
+                Rfc2898DeriveBytes.Pbkdf2(password,
+                salt,
+                Iterations,
                 hashAlgorithm, HashSize);
 
             return Convert.ToBase64String(hash);
@@ -44,8 +51,8 @@ namespace ECommerce.Helpers
             //else
             //    return false;
 
-                // Timin ataklarına karşı önlem
-          return CryptographicOperations.FixedTimeEquals(storedPasswordBytes, hashBytes);
+            // Timin ataklarına karşı önlem
+            return CryptographicOperations.FixedTimeEquals(storedPasswordBytes, hashBytes);
         }
 
     }

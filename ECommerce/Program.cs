@@ -1,4 +1,5 @@
 using ECommerce.Data;
+using ECommerce.Helpers;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -15,6 +16,9 @@ builder.Services.AddDbContext<AppDataContext>
 options.UseSqlServer(builder.Configuration.
 GetConnectionString("SqlConnection")
 ));
+
+
+builder.Services.AddSingleton<IPasswordHasher, PasswordHasher>();
 
 var app = builder.Build();
 

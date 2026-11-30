@@ -2,9 +2,7 @@
 using ECommerce.DTOs;
 using ECommerce.Helpers;
 using ECommerce.Models;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using System.Diagnostics.Eventing.Reader;
 
 namespace ECommerce.Controllers
 {
@@ -13,11 +11,14 @@ namespace ECommerce.Controllers
     public class AuthController : ControllerBase
     {
         // Kayıt ve Giriş Sign Up ve Sign In
-
-        AppDataContext db;
-        public AuthController(AppDataContext _db)
+        // Dependency Injection
+        private readonly AppDataContext db;
+        private readonly IPasswordHasher ph;
+        public AuthController(AppDataContext _db, 
+            IPasswordHasher _ph    )
         {
             db = _db;
+            ph = _ph;
         }
 
         [HttpPost("Register")]
@@ -27,10 +28,9 @@ namespace ECommerce.Controllers
             user.Email = dto.Email;
             user.Name = dto.Name;
 
-            PasswordHasher hasher = new PasswordHasher();
-            var saltBytes = hasher.GenerateSalt();
+            var saltBytes = ph.GenerateSalt();
             user.Salt = Convert.ToBase64String(saltBytes);
-            user.Hash = hasher.Hash(dto.Password, saltBytes);
+            user.Hash = ph.Hash(dto.Password, saltBytes);
 
             user.Password = " ";
 
@@ -54,8 +54,7 @@ namespace ECommerce.Controllers
                 return BadRequest("email hatalı");
             }
         
-            PasswordHasher hasher = new PasswordHasher();
-            bool isSuccess = hasher.Verify(dto.Password, user.Hash, user.Salt);
+            bool isSuccess = ph.Verify(dto.Password, user.Hash, user.Salt);
 
             if (!isSuccess) 
                 return BadRequest("Kullanıcı bilgielri hatalı");
