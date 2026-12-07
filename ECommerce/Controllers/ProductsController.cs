@@ -1,5 +1,6 @@
 ﻿using ECommerce.Data;
 using ECommerce.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
@@ -7,6 +8,7 @@ namespace ECommerce.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize] // Bu Attribute gelen isteklerde token olma zorunluluğunu belirtir.
     public class ProductsController : ControllerBase
     {
 
