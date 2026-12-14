@@ -4,6 +4,7 @@ using ECommerce.Helpers;
 using ECommerce.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace ECommerce.Controllers
 {
@@ -25,12 +26,14 @@ namespace ECommerce.Controllers
             jwtHelper = _jwtTokenHelper;
         }
 
+        [AllowAnonymous]
         [HttpPost("Register")]
         public async Task<IActionResult> Register(RegisterDTO dto)
         {
             User user = new User();
             user.Email = dto.Email;
             user.Name = dto.Name;
+            user.Role = "User";
 
             var saltBytes = ph.GenerateSalt();
             user.Salt = Convert.ToBase64String(saltBytes);
@@ -44,6 +47,7 @@ namespace ECommerce.Controllers
             return Ok();
         }
 
+        [AllowAnonymous]
         [HttpPost("Login")]
         public async Task<IActionResult> Login(LoginDTO dto)
         {
@@ -63,13 +67,32 @@ namespace ECommerce.Controllers
                 return BadRequest("Kullanıcı bilgielri hatalı");
             else
             {
-                // Tokrn üret ve döndür
-              string jwtToken =  jwtHelper.GenerateToken(user.Id, user.Email);
+                // Token üret ve döndür
+              string jwtToken =  
+                    jwtHelper.GenerateToken(user.Id, user.Email, user.Role);
                 return Ok(jwtToken);
             
             }
 
         }
 
+        [Authorize(Roles = "Admin")]
+        [HttpPut("{role}")]
+        public async Task<IActionResult> ChangeRole(int id, string role = "User")
+        {
+            if (id <= 0 || (role != "User" && role != "Admin"))
+                return BadRequest();
+
+            var user = await db.Users.FindAsync(id);
+            if (user == null)
+                return BadRequest();
+
+            user.Role = role;
+
+            db.Entry(user).State = EntityState.Modified;
+            await db.SaveChangesAsync();
+
+            return Ok();
+        }
     }
 }

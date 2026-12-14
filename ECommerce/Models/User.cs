@@ -12,6 +12,9 @@ namespace ECommerce.Models
         public string Email { get; set; }
         public string Password { get; set; }
 
+        [Required, MaxLength(10)]
+        public string Role { get; set; } = "User"; // User veya Admin
+
         public string Hash { get; set; }
         public string Salt { get; set; }
         public bool IsActive { get; set; } = true;

@@ -11,13 +11,18 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
-builder.Services.AddControllers();
+builder.Services.AddControllers()
+    .AddJsonOptions(options =>
+    {
+        options.JsonSerializerOptions.ReferenceHandler = System.Text.Json.Serialization.ReferenceHandler.IgnoreCycles;
+    });
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(c =>
 {
     // Add the JWT Bearer definition to Swagger
-    c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+    c.AddSecurityDefinition("Bearer", 
+        new OpenApiSecurityScheme
     {
         Description = "JWT Authorization header using the Bearer scheme. \r\n\r\n " +
                       "Enter 'Bearer' [space] and then your token in the text input below.\r\n\r\n" +
@@ -59,8 +64,10 @@ builder.Services.AddSingleton<JwtTokenHelper>();
 // JWT Token 
 builder.Services.AddAuthentication(opt => // Bearer atamasý
 {
-    opt.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
-    opt.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+    opt.DefaultAuthenticateScheme = 
+    JwtBearerDefaults.AuthenticationScheme;
+    opt.DefaultChallengeScheme = 
+    JwtBearerDefaults.AuthenticationScheme;
 })
     .AddJwtBearer(opt => // Token doðrulama kýsmý
     {
@@ -70,9 +77,13 @@ builder.Services.AddAuthentication(opt => // Bearer atamasý
             ValidateAudience = true,
             ValidateLifetime = true,
             ValidateIssuerSigningKey = true,
-            ValidIssuer = builder.Configuration["JwtSettings:Issuer"],
-            ValidAudience = builder.Configuration["JwtSettings:Audience"],
-            IssuerSigningKey = new SymmetricSecurityKey(Encoding.ASCII.GetBytes(builder.Configuration["JwtSettings:SecretKey"]))
+            ValidIssuer = 
+            builder.Configuration["JwtSettings:Issuer"],
+            ValidAudience = 
+            builder.Configuration["JwtSettings:Audience"],
+            IssuerSigningKey = 
+            new SymmetricSecurityKey(Encoding.ASCII.GetBytes(
+           builder.Configuration["JwtSettings:SecretKey"]))
         };
     });
 
@@ -90,7 +101,7 @@ if (app.Environment.IsDevelopment())
 app.UseHttpsRedirection();
 
 app.UseAuthentication(); // JWT Token validasyonunu baþlatýr
-app.UseAuthorization();
+app.UseAuthorization(); // role yönetimini otomatik yapar
 
 app.MapControllers();
 

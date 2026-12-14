@@ -14,30 +14,32 @@ namespace ECommerce.Helpers
             _configuration = configuration;
         }
 
-        public string GenerateToken(int id, string email)
+        public string GenerateToken(int id, string email, string role)
         {
-            byte[] secretKey = Encoding.ASCII.GetBytes(_configuration["JwtSettings:SecretKey"]);
+            byte[] secretKey = Encoding.ASCII.GetBytes(
+                _configuration["JwtSettings:SecretKey"]);
 
             var claims = new ClaimsIdentity(new Claim[]
             {
                 new Claim(ClaimTypes.Email, email),
-                new Claim("Id", id.ToString())
+                new Claim("Id", id.ToString()),
+                new Claim(ClaimTypes.Role, role)
             });
 
-            var handler = new JwtSecurityTokenHandler();
             var descriptor = new SecurityTokenDescriptor()
             {
                 Issuer = _configuration["JwtSettings:Issuer"],
                 Audience = _configuration["JwtSettings:Audience"],
-                Expires = DateTime.Now.AddMinutes(Convert.ToInt32(_configuration["JwtSettings:ExpiryInMinutes"])),
+                Expires = DateTime.Now.AddMinutes(Convert.ToInt32(
+                    _configuration["JwtSettings:ExpiryInMinutes"])),
                 Subject = claims,
                 SigningCredentials = new SigningCredentials(
-                    new SymmetricSecurityKey(secretKey), SecurityAlgorithms.HmacSha256Signature)
+                    new SymmetricSecurityKey(secretKey), 
+                    SecurityAlgorithms.HmacSha256Signature)
             };
 
-
+            var handler = new JwtSecurityTokenHandler();
             var token = handler.CreateToken(descriptor);
-
             return handler.WriteToken(token);
         }
 

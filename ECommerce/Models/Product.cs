@@ -13,5 +13,10 @@ namespace ECommerce.Models
         public decimal Price { get; set; }
         public int Stock { get; set; }
         public bool IsActive { get; set; } = true;
+        
+    
+        // Her ürünün bir kategorisi vardır
+        public Category Category { get; set; }
+        public List<Tag> Tags { get; set; } = new List<Tag>();
     }
 }
